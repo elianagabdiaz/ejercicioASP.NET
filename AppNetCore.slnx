@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AppNetCore.Models/AppNetCore.Models.csproj" />
+  <Project Path="AppNetCore/AppNetCore.csproj" />
+</Solution>
